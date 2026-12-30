@@ -1,0 +1,42 @@
+.popular-trek {
+    padding: 60px 40px;
+}
+
+.trek-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.trek-card {
+    border: 1px solid #d9d4c7;
+    border-radius: 20px;
+    background: #ffffff;
+}
+
+.trek-card h3 {
+    font-family: "Fraunces", serif;
+    margin: 0 0 8px;
+}
+
+.trek-price {
+    color: #1f4d3a;
+    font-weight: 600;
+
+}    
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+
+.section-label {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #2E7D4F;
+  margin: 0;
+}
